@@ -1,0 +1,783 @@
+{
+ "quien": "mika",
+ "alto": 260,
+ "lienzo": {
+  "w": 511,
+  "h": 398,
+  "anclaX": 266,
+  "anclaY": 310,
+  "centroAlto": 120
+ },
+ "fotogramas": [
+  {
+   "nombre": "guardia-1",
+   "hoja": "G1",
+   "efecto": false,
+   "aire": false,
+   "archivo": "guardia-1.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.3714,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "guardia-2",
+   "hoja": "G1",
+   "efecto": false,
+   "aire": false,
+   "archivo": "guardia-2.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.3714,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "guardia-3",
+   "hoja": "G1",
+   "efecto": false,
+   "aire": false,
+   "archivo": "guardia-3.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.3714,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "andar-1",
+   "hoja": "G2",
+   "efecto": false,
+   "aire": false,
+   "archivo": "andar-1.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.499,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "andar-2",
+   "hoja": "G2",
+   "efecto": false,
+   "aire": false,
+   "archivo": "andar-2.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.499,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "andar-3",
+   "hoja": "G2",
+   "efecto": false,
+   "aire": false,
+   "archivo": "andar-3.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.499,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "retroceder",
+   "hoja": "G2",
+   "efecto": false,
+   "aire": false,
+   "archivo": "retroceder.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.499,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "zarpazo-prep",
+   "hoja": "G3",
+   "efecto": false,
+   "aire": false,
+   "archivo": "zarpazo-prep.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.5256,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "zarpazo",
+   "hoja": "G3",
+   "efecto": false,
+   "aire": false,
+   "archivo": "zarpazo.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.5256,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "zarpazo-vuelve",
+   "hoja": "G3",
+   "efecto": false,
+   "aire": false,
+   "archivo": "zarpazo-vuelve.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.5256,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "reves",
+   "hoja": "G3",
+   "efecto": false,
+   "aire": false,
+   "archivo": "reves.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.5256,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "reves-vuelve",
+   "hoja": "G3",
+   "efecto": false,
+   "aire": false,
+   "archivo": "reves-vuelve.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.5256,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "patada-prep",
+   "hoja": "G4",
+   "efecto": false,
+   "aire": true,
+   "archivo": "patada-prep.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.5489,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "patada",
+   "hoja": "G4",
+   "efecto": false,
+   "aire": true,
+   "archivo": "patada.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.5489,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "patada-cima",
+   "hoja": "G4",
+   "efecto": false,
+   "aire": true,
+   "archivo": "patada-cima.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.5489,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "patada-aterriza",
+   "hoja": "G4",
+   "efecto": false,
+   "aire": false,
+   "archivo": "patada-aterriza.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.5489,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "carga",
+   "hoja": "G5",
+   "efecto": false,
+   "aire": false,
+   "archivo": "carga.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.5342,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "carga-max",
+   "hoja": "G5",
+   "efecto": false,
+   "aire": false,
+   "archivo": "carga-max.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.5342,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "lanza",
+   "hoja": "G5",
+   "efecto": false,
+   "aire": false,
+   "archivo": "lanza.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.5342,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "proyectil-1",
+   "hoja": "G5",
+   "efecto": true,
+   "aire": false,
+   "archivo": "proyectil-1.png",
+   "w": 237,
+   "h": 147,
+   "escala": 0.5342,
+   "ancla": [
+    119,
+    74
+   ]
+  },
+  {
+   "nombre": "proyectil-2",
+   "hoja": "G5",
+   "efecto": true,
+   "aire": false,
+   "archivo": "proyectil-2.png",
+   "w": 234,
+   "h": 160,
+   "escala": 0.5342,
+   "ancla": [
+    117,
+    80
+   ]
+  },
+  {
+   "nombre": "proyectil-impacto",
+   "hoja": "G5",
+   "efecto": true,
+   "aire": false,
+   "archivo": "proyectil-impacto.png",
+   "w": 278,
+   "h": 233,
+   "escala": 0.5342,
+   "ancla": [
+    139,
+    117
+   ]
+  },
+  {
+   "nombre": "rodillo-arranque",
+   "hoja": "G6",
+   "efecto": false,
+   "aire": false,
+   "archivo": "rodillo-arranque.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.4728,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "rodillo",
+   "hoja": "G6",
+   "efecto": false,
+   "aire": false,
+   "archivo": "rodillo.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.4728,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "rodillo-frena",
+   "hoja": "G6",
+   "efecto": false,
+   "aire": false,
+   "archivo": "rodillo-frena.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.4728,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "agarra",
+   "hoja": "G7",
+   "efecto": false,
+   "aire": true,
+   "archivo": "agarra.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.3837,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "agarra-lanza",
+   "hoja": "G7",
+   "efecto": false,
+   "aire": true,
+   "archivo": "agarra-lanza.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.3837,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "agarrada",
+   "hoja": "G7",
+   "efecto": false,
+   "aire": true,
+   "archivo": "agarrada.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.3837,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "cubre",
+   "hoja": "G8",
+   "efecto": false,
+   "aire": false,
+   "archivo": "cubre.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.4964,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "bloqueo",
+   "hoja": "G8",
+   "efecto": false,
+   "aire": false,
+   "archivo": "bloqueo.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.4964,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "dano-1",
+   "hoja": "G8",
+   "efecto": false,
+   "aire": false,
+   "archivo": "dano-1.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.4964,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "dano-2",
+   "hoja": "G8",
+   "efecto": false,
+   "aire": false,
+   "archivo": "dano-2.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.4964,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "dano-fuerte",
+   "hoja": "G9",
+   "efecto": false,
+   "aire": true,
+   "archivo": "dano-fuerte.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.5755,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "cae",
+   "hoja": "G9",
+   "efecto": false,
+   "aire": true,
+   "archivo": "cae.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.5755,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "rebote",
+   "hoja": "G9",
+   "efecto": false,
+   "aire": false,
+   "archivo": "rebote.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.5755,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "suelo",
+   "hoja": "G9",
+   "efecto": false,
+   "aire": false,
+   "archivo": "suelo.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.5755,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "levanta-1",
+   "hoja": "G9",
+   "efecto": false,
+   "aire": false,
+   "archivo": "levanta-1.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.5755,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "levanta-2",
+   "hoja": "G9",
+   "efecto": false,
+   "aire": false,
+   "archivo": "levanta-2.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.5755,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "salto-sube",
+   "hoja": "G10",
+   "efecto": false,
+   "aire": true,
+   "archivo": "salto-sube.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.5828,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "salto-cima",
+   "hoja": "G10",
+   "efecto": false,
+   "aire": true,
+   "archivo": "salto-cima.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.5828,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "salto-baja",
+   "hoja": "G10",
+   "efecto": false,
+   "aire": true,
+   "archivo": "salto-baja.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.5828,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "aire-prep",
+   "hoja": "G10",
+   "efecto": false,
+   "aire": true,
+   "archivo": "aire-prep.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.5828,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "aire-golpe",
+   "hoja": "G10",
+   "efecto": false,
+   "aire": true,
+   "archivo": "aire-golpe.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.5828,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "mareo-1",
+   "hoja": "G11",
+   "efecto": false,
+   "aire": false,
+   "archivo": "mareo-1.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.3222,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "mareo-2",
+   "hoja": "G11",
+   "efecto": false,
+   "aire": false,
+   "archivo": "mareo-2.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.3222,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "super-pose",
+   "hoja": "G12",
+   "efecto": false,
+   "aire": false,
+   "archivo": "super-pose.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.449,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "super-suelta",
+   "hoja": "G12",
+   "efecto": false,
+   "aire": false,
+   "archivo": "super-suelta.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.449,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "chispa",
+   "hoja": "G12",
+   "efecto": true,
+   "aire": false,
+   "archivo": "chispa.png",
+   "w": 238,
+   "h": 222,
+   "escala": 0.449,
+   "ancla": [
+    119,
+    111
+   ]
+  },
+  {
+   "nombre": "retrato",
+   "hoja": "G13",
+   "efecto": true,
+   "aire": false,
+   "archivo": "retrato.png",
+   "w": 820,
+   "h": 206,
+   "escala": 0.3775,
+   "ancla": [
+    410,
+    103
+   ]
+  },
+  {
+   "nombre": "gatos",
+   "hoja": "G14",
+   "efecto": true,
+   "aire": false,
+   "archivo": "gatos.png",
+   "w": 344,
+   "h": 520,
+   "escala": 0.3448,
+   "ancla": [
+    172,
+    260
+   ]
+  },
+  {
+   "nombre": "presenta-1",
+   "hoja": "G15",
+   "efecto": false,
+   "aire": false,
+   "archivo": "presenta-1.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.4934,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "presenta-2",
+   "hoja": "G15",
+   "efecto": false,
+   "aire": false,
+   "archivo": "presenta-2.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.4934,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "victoria-1",
+   "hoja": "G15",
+   "efecto": false,
+   "aire": false,
+   "archivo": "victoria-1.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.4934,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "victoria-2",
+   "hoja": "G15",
+   "efecto": false,
+   "aire": false,
+   "archivo": "victoria-2.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.4934,
+   "ancla": [
+    266,
+    310
+   ]
+  },
+  {
+   "nombre": "victoria-3",
+   "hoja": "G15",
+   "efecto": false,
+   "aire": false,
+   "archivo": "victoria-3.png",
+   "w": 511,
+   "h": 398,
+   "escala": 0.4934,
+   "ancla": [
+    266,
+    310
+   ]
+  }
+ ]
+}
