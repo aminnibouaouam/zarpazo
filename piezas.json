@@ -1,0 +1,169 @@
+{
+ "carteles": [
+  {
+   "nombre": "logo",
+   "archivo": "carteles/logo.png",
+   "w": 708,
+   "h": 402,
+   "hoja": "C1"
+  },
+  {
+   "nombre": "ronda-1",
+   "archivo": "carteles/ronda-1.png",
+   "w": 492,
+   "h": 273,
+   "hoja": "C2"
+  },
+  {
+   "nombre": "ronda-2",
+   "archivo": "carteles/ronda-2.png",
+   "w": 494,
+   "h": 264,
+   "hoja": "C2"
+  },
+  {
+   "nombre": "ronda-final",
+   "archivo": "carteles/ronda-final.png",
+   "w": 513,
+   "h": 255,
+   "hoja": "C2"
+  },
+  {
+   "nombre": "a-luchar",
+   "archivo": "carteles/a-luchar.png",
+   "w": 488,
+   "h": 237,
+   "hoja": "C3"
+  },
+  {
+   "nombre": "ko",
+   "archivo": "carteles/ko.png",
+   "w": 452,
+   "h": 273,
+   "hoja": "C3"
+  },
+  {
+   "nombre": "contra",
+   "archivo": "carteles/contra.png",
+   "w": 456,
+   "h": 224,
+   "hoja": "C3"
+  },
+  {
+   "nombre": "perfecto",
+   "archivo": "carteles/perfecto.png",
+   "w": 484,
+   "h": 252,
+   "hoja": "C3"
+  },
+  {
+   "nombre": "gana-kiba",
+   "archivo": "carteles/gana-kiba.png",
+   "w": 632,
+   "h": 244,
+   "hoja": "C4"
+  },
+  {
+   "nombre": "gana-mika",
+   "archivo": "carteles/gana-mika.png",
+   "w": 626,
+   "h": 247,
+   "hoja": "C4"
+  }
+ ],
+ "efectos": [
+  {
+   "nombre": "chispa",
+   "archivo": "efectos/chispa.png",
+   "w": 118,
+   "h": 120,
+   "hoja": "E1"
+  },
+  {
+   "nombre": "chispa-grande",
+   "archivo": "efectos/chispa-grande.png",
+   "w": 238,
+   "h": 212,
+   "hoja": "E1"
+  },
+  {
+   "nombre": "escudo",
+   "archivo": "efectos/escudo.png",
+   "w": 158,
+   "h": 174,
+   "hoja": "E1"
+  },
+  {
+   "nombre": "polvo",
+   "archivo": "efectos/polvo.png",
+   "w": 308,
+   "h": 105,
+   "hoja": "E1"
+  },
+  {
+   "nombre": "polvo-chico",
+   "archivo": "efectos/polvo-chico.png",
+   "w": 128,
+   "h": 65,
+   "hoja": "E1"
+  },
+  {
+   "nombre": "velo",
+   "archivo": "efectos/velo.png",
+   "w": 1400,
+   "h": 800,
+   "hoja": "propio"
+  }
+ ],
+ "marcador": [
+  {
+   "nombre": "hueso",
+   "archivo": "marcador/hueso.png",
+   "w": 72,
+   "h": 69,
+   "hoja": "H1"
+  },
+  {
+   "nombre": "pescado",
+   "archivo": "marcador/pescado.png",
+   "w": 72,
+   "h": 56,
+   "hoja": "H1"
+  },
+  {
+   "nombre": "orbe-luna",
+   "archivo": "marcador/orbe-luna.png",
+   "w": 54,
+   "h": 55,
+   "hoja": "H1"
+  },
+  {
+   "nombre": "orbe-huella",
+   "archivo": "marcador/orbe-huella.png",
+   "w": 54,
+   "h": 55,
+   "hoja": "H1"
+  },
+  {
+   "nombre": "retrato-kiba",
+   "archivo": "marcador/retrato-kiba.png",
+   "w": 108,
+   "h": 110,
+   "hoja": "H1"
+  },
+  {
+   "nombre": "retrato-mika",
+   "archivo": "marcador/retrato-mika.png",
+   "w": 108,
+   "h": 111,
+   "hoja": "H1"
+  },
+  {
+   "nombre": "medalla",
+   "archivo": "marcador/medalla.png",
+   "w": 60,
+   "h": 68,
+   "hoja": "H1"
+  }
+ ]
+}
